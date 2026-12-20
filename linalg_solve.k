@@ -2,7 +2,7 @@ namespace linalg_solve;
 
 import std;
 import math;
-import .internal.core;
+import .internal.linalg_solve_core;
 
 struct LinearResult {
     ok:        bool   = false,
@@ -30,7 +30,7 @@ fn solve_linear(a: const f64[:], b: const f64[:], n: i64) -> LinearResult {
     var rhs:   f64[6]  = [0.0; 6];
     var scale: f64[6]  = [0.0; 6];
     for i in 0..n {
-        scale[i] = core::row_scale(a, n, i);
+        scale[i] = linalg_solve_core::row_scale(a, n, i);
         if scale[i] < 1.0e-12 {
             return LinearResult { ok: false, rc: 3, .. };
         }
