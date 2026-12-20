@@ -1,6 +1,6 @@
 # k-linalg-solve
 
-K1605 · 线性方程组 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1605 · 线性方程组 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 带行缩放部分主元与残差检验的线性方程组 Ax=b 求解器。
 
@@ -11,7 +11,7 @@ K1605 · 线性方程组 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import linalg_solve;`：
 
 ```sh
-k add kense-labs/k-linalg-solve --version "^0.1.0"
+k add kense-labs/k-linalg-solve --version "^0.1.1"
 k lock
 k audit
 ```
